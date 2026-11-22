@@ -1,5 +1,5 @@
 // 자동 생성: python scripts/build_dashboard_data.py (직접 고치지 말 것)
-// 주차 2026-11-15 · 생성 2026-11-19 17:39
+// 주차 2026-11-15 · 생성 2026-11-20 20:53
 const CH_REAL=[
  {
   "t": "한터 주간 앨범",
@@ -12,7 +12,7 @@ const CH_REAL=[
   "l": [
    {
     "n": "엔시티 드림",
-    "en": "엔시티 드림",
+    "en": "NCT DREAM",
     "key": "엔시티드림",
     "s": "DREAM AFTER DREAM",
     "a": "",
@@ -24,12 +24,12 @@ const CH_REAL=[
    },
    {
     "n": "에이티즈",
-    "en": "에이티즈",
-    "key": "에이티즈",
+    "en": "ATEEZ",
+    "key": "ateez",
     "s": "GOLDEN HOUR : Part.6",
-    "a": "",
-    "g": "",
-    "src": "",
+    "a": "KQ",
+    "g": "KQ",
+    "src": "한터·써클 차트 소속사 표기",
     "k": true,
     "p": "NEW",
     "v": "990,321장"
@@ -146,9 +146,9 @@ const CH_REAL=[
     "en": "ATEEZ",
     "key": "ateez",
     "s": "GOLDEN HOUR : Part.6",
-    "a": "",
-    "g": "",
-    "src": "",
+    "a": "KQ",
+    "g": "KQ",
+    "src": "한터·써클 차트 소속사 표기",
     "k": true,
     "p": "NEW",
     "v": "998,218장"
@@ -170,9 +170,9 @@ const CH_REAL=[
     "en": "ATEEZ",
     "key": "ateez",
     "s": "GOLDEN HOUR : Part.6 (POCA)",
-    "a": "",
-    "g": "",
-    "src": "",
+    "a": "KQ",
+    "g": "KQ",
+    "src": "한터·써클 차트 소속사 표기",
     "k": true,
     "p": "NEW",
     "v": "348,808장"
@@ -1777,7 +1777,7 @@ const D_REAL=[
    {
     "rule": "팬덤>대중성",
     "p": 5,
-    "obs": "초동 108.6만(초동 집계 48팀 중 11위)이지만 Hot 100·Global 200 미진입",
+    "obs": "초동 108.6만(초동 집계 49팀 중 12위)이지만 Hot 100·Global 200 미진입",
     "sug": "초동 108.6만 팬덤에 비해 음원 대중성 약함 → 예능·숏폼·OST로 대중 노출 확대",
     "txt": "초동 108.6만·곡 차트 미진입 → 예능·숏폼 노출"
    }
@@ -2045,9 +2045,9 @@ const D_REAL=[
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 30.1만, 초동 집계 48팀 중 31위(상위 65%) · 비슷한 규모: xikers, NMIXX",
-    "sug": "초동 30.1만(31위) 규모의 동급 팀(xikers, NMIXX)과 해외 성적을 비교해 강점 시장 선택",
-    "txt": "초동 31위/48팀 → 동급 xikers·NMIXX와 비교"
+    "obs": "초동 30.1만, 초동 집계 49팀 중 32위(상위 65%) · 비슷한 규모: xikers, NMIXX",
+    "sug": "초동 30.1만(32위) 규모의 동급 팀(xikers, NMIXX)과 해외 성적을 비교해 강점 시장 선택",
+    "txt": "초동 32위/49팀 → 동급 xikers·NMIXX와 비교"
    }
   ]
  },
@@ -2112,9 +2112,9 @@ const D_REAL=[
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 35만, 초동 집계 48팀 중 30위(상위 62%) · 비슷한 규모: NEXZ, IDID",
-    "sug": "초동 35만(30위) 규모의 동급 팀(NEXZ, IDID)과 해외 성적을 비교해 강점 시장 선택",
-    "txt": "초동 30위/48팀 → 동급 NEXZ·IDID와 비교"
+    "obs": "초동 35만, 초동 집계 49팀 중 31위(상위 63%) · 비슷한 규모: NEXZ, IDID",
+    "sug": "초동 35만(31위) 규모의 동급 팀(NEXZ, IDID)과 해외 성적을 비교해 강점 시장 선택",
+    "txt": "초동 31위/49팀 → 동급 NEXZ·IDID와 비교"
    }
   ]
  },
@@ -2326,13 +2326,13 @@ const D_REAL=[
   "lb": "KQ",
   "al": "GOLDEN HOUR : Part.6",
   "rel": "2026-11-13",
-  "kind": "single",
-  "sale": null,
-  "prev": null,
-  "pal": "",
-  "sr": null,
-  "pr": null,
-  "sst": "집계 전",
+  "kind": "",
+  "sale": 205.6,
+  "prev": 188.6,
+  "pal": "GOLDEN HOUR : Part.5",
+  "sr": 2055545,
+  "pr": 1885712,
+  "sst": null,
   "cum": 138.3,
   "rk": [
    1,
@@ -2342,7 +2342,7 @@ const D_REAL=[
   ],
   "c": [
    "집계 전",
-   "집계 전",
+   "50위 밖",
    "집계 전",
    "미확인",
    "미확인",
@@ -2357,43 +2357,32 @@ const D_REAL=[
   "latamTxt": "",
   "src": {
    "초동": "https://www.hanteochart.com/ko/albums/900565659",
-   "전작": "",
+   "전작": "https://www.hanteochart.com/ko/albums/900560878",
    "써클 누적": "https://circlechart.kr/page_chart/album.circle?nationGbn=T&termGbn=week&hitYear=2026&targetTime=46&yearTime=3",
    "써클 식": "GOLDEN HOUR : Part.6 2026년 998,218 + GOLDEN HOUR : Part.6 (WITHVUU) 2026년 26,598 + GOLDEN HOUR : Part.6 (POCA) 2026년 348,808 + GOLDEN HOUR : Part.6 (LP) 2026년 9,599 = 1,383,223 (써클 주간 Total_CNT 버전별·연도별 마지막 Top100 진입 주 기준, 2026-11-08~2026-11-14주까지; Top100 밖 주 판매분 미포함)",
    "주간 순위": "https://circlechart.kr/page_chart/album.circle?nationGbn=T&termGbn=week&hitYear=2026&targetTime=46&yearTime=3",
-   "빌보드 200": "https://www.billboard.com/artist/ateez/chart-history/tlp/",
-   "오리콘": "https://www.oricon.co.jp/rank/ja/w/",
+   "빌보드 200": "https://www.billboard.com/charts/billboard-200/2026-11-21/",
+   "오리콘": "https://www.oricon.co.jp/rank/ja/w/2026-11-23/",
    "UK": "https://www.officialcharts.com/charts/albums-chart/20261120/7502/",
    "Hot 100": "https://www.billboard.com/artist/ateez/chart-history/hsi/",
    "남미 iTunes": ""
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv auto 2026-11-19). 감지: 한터 표기: GOLDEN HOUR : Part.6: 미니앨범 15집; 아티스트 표기: 에이티즈; 자동 감지: 새 최신 앨범 (싱글 앨범). 발매일=한터 판매개시일. 싱글 앨범(전작은 같은 종류끼리). 전작 미등록. 한터 초동 7일 미완료(발매 2026-11-13); 빌보드200 첫 집계 차트 2026-11-28자(발표 2026-11-24) 미공개; 오리콘: 발매 7일 이내(발매 2026-11-13); UK 첫 집계 차트 2026-11-20자 미발표",
-  "live": {
-   "v": 170.0,
-   "raw": 1699685,
-   "days": 6,
-   "from": "2026-11-13",
-   "to": "2026-11-18",
-   "per": "11/13~11/18",
-   "prevSame": null,
-   "checked": "2026-11-19",
-   "src": "https://www.hanteochart.com/ko/albums/900565659",
-   "formula": "한터 초동 그래프 sumValue = 발매 후 6일 판매 합(모든 버전), 7일 미완료 → 진행 중"
-  },
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv auto 2026-11-19). 감지: 한터 표기: GOLDEN HOUR : Part.6: 미니앨범 15집; 아티스트 표기: 에이티즈; 자동 감지: 새 최신 앨범 (미니앨범 15집; 버전명 Single CD VER.로 싱글 오분류 → 2026-11-20 수정). 발매일=한터 판매개시일. /artist/ateez/ 페이지에 차트 이력 블록 없음; 빌보드200 첫 집계 차트 2026-11-28자(발표 2026-11-24) 미공개; 오리콘 무료 공개 Top50 확인: 2026-11-23자; 미발표 2026-11-30, 2026-12-07자; UK 첫 집계 차트 2026-11-20자 미발표",
+  "live": null,
   "ins": [
-   {
-    "rule": "초동 진행 중",
-    "p": 0,
-    "obs": "「GOLDEN HOUR : Part.6」 초동 진행 중 170만(한터 11/13~11/18, 11/19 기준·7일 확정 전)",
-    "sug": "7일 확정 초동(다음 주 목요일 수집)와 해외 차트 진입 확인",
-    "txt": "초동 진행 중 170만(11/19 기준) → 다음 주 7일 초동 확인"
-   },
    {
     "rule": "싱글",
     "p": 1,
     "obs": "수록 싱글 「Drip」 Global 200 191위 · YouTube 한국 12위",
     "sug": "「GOLDEN HOUR : Part.6」 홍보에 「Drip」 반응(Global 200 191위)을 앞세우기",
     "txt": "「Drip」 Global 200 191위 → Part.6 홍보에 활용"
+   },
+   {
+    "rule": "국내 팬덤>음원",
+    "p": 5,
+    "obs": "한터 Top 10(11/9~11/15)·써클 Top 10(11/8~11/14) 진입, 멜론 Top 10(11/9~11/15) 밖",
+    "sug": "「GOLDEN HOUR : Part.6」 앨범 판매 대비 국내 음원 반응 약함 → 음악방송 외 예능·숏폼으로 타이틀곡 노출",
+    "txt": "앨범 한터 Top 10, 음원 멜론 밖 → 예능·숏폼 노출"
    }
   ]
  },
@@ -2419,7 +2408,7 @@ const D_REAL=[
    null
   ],
   "c": [
-   null,
+   "확인 불가",
    "50위 밖",
    null,
    "미확인",
@@ -2445,15 +2434,15 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": ""
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv manual 2026-11-04). 감지: 한터 idx 확인 2026-11-05 (chart-graph 표기: 싸이커스(xikers) - ROUTE ZERO : The CALLING). /artist/xikers/ 페이지에 차트 이력 블록 없음 -> 빌보드200 차트 페이지 2026-11-14~2026-11-21자 2주 확인, 앨범 없음(규칙 C); 오리콘 무료 공개 Top50 확인: 2026-11-16, 2026-11-23자; 미발표 2026-11-30자; UK Top100 확인: 2026-11-06, 2026-11-13자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv manual 2026-11-04). 감지: 한터 idx 확인 2026-11-05 (chart-graph 표기: 싸이커스(xikers) - ROUTE ZERO : The CALLING). /artist/xikers/ 페이지에 차트 이력 블록 없음; 2026-11-21~2026-11-21자 1주 확인; 실패 2026-11-14(HTTP 200); 오리콘 무료 공개 Top50 확인: 2026-11-16, 2026-11-23자; 미발표 2026-11-30자; UK Top100 확인: 2026-11-06, 2026-11-13자",
   "live": null,
   "ins": [
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 37.1만, 초동 집계 48팀 중 29위(상위 60%) · 비슷한 규모: ROSÉ, ILLIT",
-    "sug": "초동 37.1만(29위) 규모의 동급 팀(ROSÉ, ILLIT)과 해외 성적을 비교해 강점 시장 선택",
-    "txt": "초동 29위/48팀 → 동급 ROSÉ·ILLIT와 비교"
+    "obs": "초동 37.1만, 초동 집계 49팀 중 30위(상위 61%) · 비슷한 규모: ROSÉ, ILLIT",
+    "sug": "초동 37.1만(30위) 규모의 동급 팀(ROSÉ, ILLIT)과 해외 성적을 비교해 강점 시장 선택",
+    "txt": "초동 30위/49팀 → 동급 ROSÉ·ILLIT와 비교"
    }
   ]
  },
@@ -2479,7 +2468,7 @@ const D_REAL=[
    null
   ],
   "c": [
-   null,
+   "확인 불가",
    "50위 밖",
    null,
    "집계 전",
@@ -2505,13 +2494,13 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": ""
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv manual 2026-11-04). billboard.com /artist/rescene/ 404 -> 빌보드200 차트 페이지 2026-11-14~2026-11-21자 2주 확인, 앨범 없음(규칙 C); 오리콘 무료 공개 Top50 확인: 2026-11-16, 2026-11-23자; 미발표 2026-11-30자; UK Top100 확인: 2026-11-06, 2026-11-13자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv manual 2026-11-04). billboard.com /artist/rescene/ 404; 2026-11-21~2026-11-21자 1주 확인; 실패 2026-11-14(HTTP 200); 오리콘 무료 공개 Top50 확인: 2026-11-16, 2026-11-23자; 미발표 2026-11-30자; UK Top100 확인: 2026-11-06, 2026-11-13자",
   "live": null,
   "ins": [
    {
     "rule": "팬덤>대중성",
     "p": 5,
-    "obs": "초동 60.3만(초동 집계 48팀 중 20위)이지만 Hot 100·Global 200 미진입",
+    "obs": "초동 60.3만(초동 집계 49팀 중 21위)이지만 Hot 100·Global 200 미진입",
     "sug": "초동 60.3만 팬덤에 비해 음원 대중성 약함 → 예능·숏폼·OST로 대중 노출 확대",
     "txt": "초동 60.3만·곡 차트 미진입 → 예능·숏폼 노출"
    },
@@ -2585,9 +2574,9 @@ const D_REAL=[
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 10.7만, 초동 집계 48팀 중 41위(상위 85%) · 비슷한 규모: SHINee, Xdinary Heroes",
+    "obs": "초동 10.7만, 초동 집계 49팀 중 42위(상위 86%) · 비슷한 규모: SHINee, Xdinary Heroes",
     "sug": "초동 10.7만로 하위권 → 국내 팬덤 확대가 우선(팬사인회·팝업·자체 콘텐츠) · 동급 SHINee, Xdinary Heroes 사례 참고",
-    "txt": "초동 41위/48팀 → 동급 SHINee·Xdinary Heroes와 비교"
+    "txt": "초동 42위/49팀 → 동급 SHINee·Xdinary Heroes와 비교"
    }
   ]
  },
@@ -2652,9 +2641,9 @@ const D_REAL=[
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 6.1만, 초동 집계 48팀 중 47위(상위 98%) · 비슷한 규모: SOYEON",
+    "obs": "초동 6.1만, 초동 집계 49팀 중 48위(상위 98%) · 비슷한 규모: SOYEON",
     "sug": "초동 6.1만로 하위권 → 국내 팬덤 확대가 우선(팬사인회·팝업·자체 콘텐츠) · 동급 SOYEON 사례 참고",
-    "txt": "초동 47위/48팀 → 동급 SOYEON와 비교"
+    "txt": "초동 48위/49팀 → 동급 SOYEON와 비교"
    }
   ]
  },
@@ -2853,9 +2842,9 @@ const D_REAL=[
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 11.1만, 초동 집계 48팀 중 40위(상위 83%) · 비슷한 규모: SHINee, Xdinary Heroes",
+    "obs": "초동 11.1만, 초동 집계 49팀 중 41위(상위 84%) · 비슷한 규모: SHINee, Xdinary Heroes",
     "sug": "초동 11.1만로 하위권 → 국내 팬덤 확대가 우선(팬사인회·팝업·자체 콘텐츠) · 동급 SHINee, Xdinary Heroes 사례 참고",
-    "txt": "초동 40위/48팀 → 동급 SHINee·Xdinary Heroes와 비교"
+    "txt": "초동 41위/49팀 → 동급 SHINee·Xdinary Heroes와 비교"
    }
   ]
  },
@@ -3047,16 +3036,16 @@ const D_REAL=[
    {
     "rule": "팬덤>대중성",
     "p": 5,
-    "obs": "초동 100.7만(초동 집계 48팀 중 13위)이지만 Hot 100·Global 200 미진입",
+    "obs": "초동 100.7만(초동 집계 49팀 중 14위)이지만 Hot 100·Global 200 미진입",
     "sug": "초동 100.7만 팬덤에 비해 음원 대중성 약함 → 예능·숏폼·OST로 대중 노출 확대",
     "txt": "초동 100.7만·곡 차트 미진입 → 예능·숏폼 노출"
    },
    {
     "rule": "국내 팬덤>음원",
     "p": 5,
-    "obs": "써클 Top 10(11/8~11/14) 진입, 멜론 Top 10(11/9~11/15) 밖",
+    "obs": "한터 Top 10(11/9~11/15)·써클 Top 10(11/8~11/14) 진입, 멜론 Top 10(11/9~11/15) 밖",
     "sug": "「Beat It Up (미니 6집)」 앨범 판매 대비 국내 음원 반응 약함 → 음악방송 외 예능·숏폼으로 타이틀곡 노출",
-    "txt": "앨범 써클 Top 10, 음원 멜론 밖 → 예능·숏폼 노출"
+    "txt": "앨범 한터 Top 10, 음원 멜론 밖 → 예능·숏폼 노출"
    }
   ]
  },
@@ -3350,7 +3339,7 @@ const D_REAL=[
    null
   ],
   "c": [
-   null,
+   "확인 불가",
    "50위 밖",
    null,
    null,
@@ -3376,22 +3365,22 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": ""
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.hanteochart.com/ko/artists/70012; TO US 11-02 발매 → 한터 초동 집계 전(11-08 완료). 소속=한터 주간차트 기획사 표기 플레디스; (옛 규칙 B: 싱글앨범(멜론 [싱글] 3곡 albumId=15054654, 한터 미니/정규 표기 없음) → 최신/전작 비교에서 제외(2026-11-05 manual). 한터 초동 691,479는 참고 → 집계 규칙 ② 변경(2026-11-15, 세연 님): 싱글 앨범(실물)도 최신 앨범·이번 주 컴백으로 셈, 전작은 같은 종류끼리(같은 종류 전작 없음 → 비교 비움). 싱글 앨범(전작은 같은 종류끼리). 전작 미등록. /artist/tws/ 페이지에 차트 이력 블록 없음 -> 빌보드200 차트 페이지 2026-11-14~2026-11-21자 2주 확인, 앨범 없음(규칙 C); 오리콘 무료 공개 Top50 확인: 2026-11-16, 2026-11-23자; 미발표 2026-11-30자; UK Top100 확인: 2026-11-06, 2026-11-13자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.hanteochart.com/ko/artists/70012; TO US 11-02 발매 → 한터 초동 집계 전(11-08 완료). 소속=한터 주간차트 기획사 표기 플레디스; (옛 규칙 B: 싱글앨범(멜론 [싱글] 3곡 albumId=15054654, 한터 미니/정규 표기 없음) → 최신/전작 비교에서 제외(2026-11-05 manual). 한터 초동 691,479는 참고 → 집계 규칙 ② 변경(2026-11-15, 세연 님): 싱글 앨범(실물)도 최신 앨범·이번 주 컴백으로 셈, 전작은 같은 종류끼리(같은 종류 전작 없음 → 비교 비움). 싱글 앨범(전작은 같은 종류끼리). 전작 미등록. /artist/tws/ 페이지에 차트 이력 블록 없음; 2026-11-21~2026-11-21자 1주 확인; 실패 2026-11-14(HTTP 200); 오리콘 무료 공개 Top50 확인: 2026-11-16, 2026-11-23자; 미발표 2026-11-30자; UK Top100 확인: 2026-11-06, 2026-11-13자",
   "live": null,
   "ins": [
    {
     "rule": "팬덤>대중성",
     "p": 5,
-    "obs": "초동 82.5만(초동 집계 48팀 중 16위)이지만 Hot 100·Global 200 미진입",
+    "obs": "초동 82.5만(초동 집계 49팀 중 17위)이지만 Hot 100·Global 200 미진입",
     "sug": "초동 82.5만 팬덤에 비해 음원 대중성 약함 → 예능·숏폼·OST로 대중 노출 확대",
     "txt": "초동 82.5만·곡 차트 미진입 → 예능·숏폼 노출"
    },
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 82.5만, 초동 집계 48팀 중 16위(상위 33%) · 비슷한 규모: TREASURE, NCT DREAM",
-    "sug": "초동 82.5만(16위) 규모의 동급 팀(TREASURE, NCT DREAM)과 해외 성적을 비교해 강점 시장 선택",
-    "txt": "초동 16위/48팀 → 동급 TREASURE·NCT DREAM와 비교"
+    "obs": "초동 82.5만, 초동 집계 49팀 중 17위(상위 35%) · 비슷한 규모: TREASURE, NCT DREAM",
+    "sug": "초동 82.5만(17위) 규모의 동급 팀(TREASURE, NCT DREAM)과 해외 성적을 비교해 강점 시장 선택",
+    "txt": "초동 17위/49팀 → 동급 TREASURE·NCT DREAM와 비교"
    }
   ]
  },
@@ -3443,7 +3432,7 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20260910164314/https://kworb.net/charts/aitunes/mx.html ; https://web.archive.org/web/20260908004211/https://kworb.net/charts/aitunes/br.html ; https://web.archive.org/web/20260908172920/https://kworb.net/charts/aitunes/ar.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.hanteochart.com/ko/artists/67503; YX LABELS=HYBE 일본 레이블(하이브 매핑 6개 레이블 밖 → 포함 여부 판단 필요). 『We on Fire』(2026-04-21, 900556830)은 일본 싱글로 보고 제외. Fearless 성격(일본/국내) 미확인; 빌보드 slug team-2(/artist/team/은 다른 그룹 'Team'); team-2 페이지는 차트 이력 블록 없음 → 차트 페이지 조회. /artist/team-2/ 페이지에 차트 이력 블록 없음 -> 빌보드200 차트 페이지에서 확인: Mark On Me (EP) PEAK 20위(2026-10-10자 차트 행, 해당 주 20위; 2026-09-19~2026-11-21자 10주 확인); 오리콘 2026-10-05자 1위(Mark on Me); UK Top100 확인: 2026-09-11, 2026-09-18, 2026-09-25자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.hanteochart.com/ko/artists/67503; YX LABELS=HYBE 일본 레이블(하이브 매핑 6개 레이블 밖 → 포함 여부 판단 필요). 『We on Fire』(2026-04-21, 900556830)은 일본 싱글로 보고 제외. Fearless 성격(일본/국내) 미확인; 빌보드 slug team-2(/artist/team/은 다른 그룹 'Team'); team-2 페이지는 차트 이력 블록 없음 → 차트 페이지 조회. /artist/team-2/ 페이지에 차트 이력 블록 없음 -> 빌보드200 차트 페이지에서 확인: Mark On Me (EP) PEAK 20위(2026-10-10자 차트 행, 해당 주 20위; 2026-09-19~2026-11-21자 9주 확인); 실패 2026-11-14(HTTP 200); 오리콘 2026-10-05자 1위(Mark on Me); UK Top100 확인: 2026-09-11, 2026-09-18, 2026-09-25자",
   "live": null,
   "ins": [
    {
@@ -3551,7 +3540,7 @@ const D_REAL=[
    null
   ],
   "c": [
-   null,
+   "확인 불가",
    7,
    null,
    null,
@@ -3577,7 +3566,7 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20261022022000/https://kworb.net/charts/aitunes/mx.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/. billboard.com /artist/nct-wish/ 404 -> 빌보드200 차트 페이지 2026-10-24~2026-11-21자 5주 확인, 앨범 없음(규칙 C); 오리콘 2026-10-26자 7위(I SPY); UK Top100 확인: 2026-10-16, 2026-10-23, 2026-10-30자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/. billboard.com /artist/nct-wish/ 404; 2026-10-24~2026-11-21자 4주 확인; 실패 2026-11-14(HTTP 200); 오리콘 2026-10-26자 7위(I SPY); UK Top100 확인: 2026-10-16, 2026-10-23, 2026-10-30자",
   "live": null,
   "ins": [
    {
@@ -3590,7 +3579,7 @@ const D_REAL=[
    {
     "rule": "팬덤>대중성",
     "p": 5,
-    "obs": "초동 155.9만(초동 집계 48팀 중 8위)이지만 Hot 100·Global 200 미진입",
+    "obs": "초동 155.9만(초동 집계 49팀 중 9위)이지만 Hot 100·Global 200 미진입",
     "sug": "초동 155.9만 팬덤에 비해 음원 대중성 약함 → 예능·숏폼·OST로 대중 노출 확대",
     "txt": "초동 155.9만·곡 차트 미진입 → 예능·숏폼 노출"
    }
@@ -3618,7 +3607,7 @@ const D_REAL=[
    54
   ],
   "c": [
-   null,
+   "확인 불가",
    11,
    null,
    null,
@@ -3644,13 +3633,13 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20260622232723/https://kworb.net/charts/aitunes/ar.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/; 싱글 ICONIC HEART(08-10)·Moonride(09-09)·Candy Box Lover(10-11)도 있음. billboard.com /artist/hearts2hearts/ 404 -> 빌보드200 차트 페이지 2026-07-04~2026-11-21자 21주 확인, 앨범 없음(규칙 C); 오리콘 2026-07-13자 11위(Lemon Tang); UK Top100 확인: 2026-06-26, 2026-07-03, 2026-07-10자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/; 싱글 ICONIC HEART(08-10)·Moonride(09-09)·Candy Box Lover(10-11)도 있음. billboard.com /artist/hearts2hearts/ 404; 2026-07-04~2026-11-21자 20주 확인; 실패 2026-11-14(HTTP 200); 오리콘 2026-07-13자 11위(Lemon Tang); UK Top100 확인: 2026-06-26, 2026-07-03, 2026-07-10자",
   "live": null,
   "ins": [
    {
     "rule": "팬덤>대중성",
     "p": 5,
-    "obs": "초동 59.2만(초동 집계 48팀 중 22위)이지만 Hot 100·Global 200 미진입",
+    "obs": "초동 59.2만(초동 집계 49팀 중 23위)이지만 Hot 100·Global 200 미진입",
     "sug": "초동 59.2만 팬덤에 비해 음원 대중성 약함 → 예능·숏폼·OST로 대중 노출 확대",
     "txt": "초동 59.2만·곡 차트 미진입 → 예능·숏폼 노출"
    },
@@ -3711,7 +3700,7 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/artist/wayv/chart-history/hsi/",
    "남미 iTunes": "https://web.archive.org/web/20260810230731/https://kworb.net/charts/aitunes/mx.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/; 유닛 WayV-KUN&XIAOJUN 등은 그룹으로 대표. 텐은 2026-04 SM 계약 종료(그룹 활동 유지). 빌보드200 Billboard 200 차트 이력 없음(확인 2026-11-19); 오리콘 2026-08-24자 48위(Vision Wings); UK Top100 확인: 2026-08-14, 2026-08-21, 2026-08-28자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/; 유닛 WayV-KUN&XIAOJUN 등은 그룹으로 대표. 텐은 2026-04 SM 계약 종료(그룹 활동 유지). 빌보드200 Billboard 200 차트 이력 없음(확인 2026-11-20); 오리콘 2026-08-24자 48위(Vision Wings); UK Top100 확인: 2026-08-14, 2026-08-21, 2026-08-28자",
   "live": null,
   "ins": [
    {
@@ -3724,7 +3713,7 @@ const D_REAL=[
    {
     "rule": "초동 쏠림",
     "p": 7,
-    "obs": "써클 누적 24.2만 = 한터 초동의 0.98배 (발매 101일)",
+    "obs": "써클 누적 24.2만 = 한터 초동의 0.98배 (발매 102일)",
     "sug": "「Vision Wings」 판매가 초동에 몰림 → 발매 2~4주 차 콘텐츠·이벤트로 지속력 보강",
     "txt": "누적이 초동의 0.98배 → 발매 2~4주 차 콘텐츠"
    }
@@ -3778,7 +3767,7 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/artist/shinee/chart-history/hsi/",
    "남미 iTunes": "https://web.archive.org/web/20260605123140/https://kworb.net/charts/aitunes/mx.html ; https://web.archive.org/web/20260605212337/https://kworb.net/charts/aitunes/br.html ; https://web.archive.org/web/20260603054548/https://kworb.net/charts/aitunes/pe.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/; 멤버 중 태민(빅플래닛메이드)·온유(GRIFFIN)는 타사 → 솔로 제외. 빌보드200 Billboard 200 차트 이력 없음(확인 2026-11-19); 오리콘 2026-06-22자 28위(Atmos); UK Top100 확인: 2026-06-05, 2026-06-12, 2026-06-19자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/; 멤버 중 태민(빅플래닛메이드)·온유(GRIFFIN)는 타사 → 솔로 제외. 빌보드200 Billboard 200 차트 이력 없음(확인 2026-11-20); 오리콘 2026-06-22자 28위(Atmos); UK Top100 확인: 2026-06-05, 2026-06-12, 2026-06-19자",
   "live": null,
   "ins": [
    {
@@ -3845,7 +3834,7 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/artist/red-velvet/chart-history/hsi/",
    "남미 iTunes": "https://web.archive.org/web/20260810230731/https://kworb.net/charts/aitunes/mx.html ; https://web.archive.org/web/20260808193835/https://kworb.net/charts/aitunes/br.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/; 유닛 Red Velvet - IRENE & SEULGI TILT(2025-05-26, 900543948)는 그룹으로 대표. 웬디·예리 SM 이탈. 빌보드200 차트 이력에 이 앨범 없음(확인 2026-11-19); 오리콘 2026-08-31자 27위(Velvet Summer); UK Top100 확인: 2026-08-07, 2026-08-14, 2026-08-21자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/; 유닛 Red Velvet - IRENE & SEULGI TILT(2025-05-26, 900543948)는 그룹으로 대표. 웬디·예리 SM 이탈. 빌보드200 차트 이력에 이 앨범 없음(확인 2026-11-20); 오리콘 2026-08-31자 27위(Velvet Summer); UK Top100 확인: 2026-08-07, 2026-08-14, 2026-08-21자",
   "live": null,
   "ins": [
    {
@@ -3886,7 +3875,7 @@ const D_REAL=[
    null
   ],
   "c": [
-   null,
+   "확인 불가",
    "50위 밖",
    null,
    null,
@@ -3912,7 +3901,7 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20261028234743/https://kworb.net/charts/aitunes/br.html ; https://web.archive.org/web/20261101150008/https://kworb.net/charts/aitunes/cl.html ; https://web.archive.org/web/20261028234020/https://kworb.net/charts/aitunes/pe.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/; P1: 한터 주간 앨범 5위(10.26~11.01). 솔로 데뷔 미니 1집 → 이전 음반 없음. 전작 미등록. billboard.com /artist/xiaojun/ 404 -> 빌보드200 차트 페이지 2026-11-07~2026-11-21자 3주 확인, 앨범 없음(규칙 C); 오리콘 무료 공개 Top50 확인: 2026-11-09, 2026-11-16, 2026-11-23자; UK Top100 확인: 2026-10-30, 2026-11-06, 2026-11-13자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.smentertainment.com/artist/; P1: 한터 주간 앨범 5위(10.26~11.01). 솔로 데뷔 미니 1집 → 이전 음반 없음. 전작 미등록. billboard.com /artist/xiaojun/ 404; 2026-11-07~2026-11-21자 2주 확인; 실패 2026-11-14(HTTP 200); 오리콘 무료 공개 Top50 확인: 2026-11-09, 2026-11-16, 2026-11-23자; UK Top100 확인: 2026-10-30, 2026-11-06, 2026-11-13자",
   "live": null,
   "ins": [
    {
@@ -3925,9 +3914,9 @@ const D_REAL=[
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 8만, 초동 집계 48팀 중 44위(상위 92%) · 비슷한 규모: KiiiKiii, KATSEYE",
+    "obs": "초동 8만, 초동 집계 49팀 중 45위(상위 92%) · 비슷한 규모: KiiiKiii, KATSEYE",
     "sug": "초동 8만로 하위권 → 국내 팬덤 확대가 우선(팬사인회·팝업·자체 콘텐츠) · 동급 KiiiKiii, KATSEYE 사례 참고",
-    "txt": "초동 44위/48팀 → 동급 KiiiKiii·KATSEYE와 비교"
+    "txt": "초동 45위/49팀 → 동급 KiiiKiii·KATSEYE와 비교"
    }
   ]
  },
@@ -3953,7 +3942,7 @@ const D_REAL=[
    null
   ],
   "c": [
-   null,
+   "확인 불가",
    9,
    null,
    null,
@@ -3979,7 +3968,7 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20260825000832/https://kworb.net/charts/aitunes/pe.html ; https://web.archive.org/web/20260828072314/https://kworb.net/charts/aitunes/pe.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.jype.com/Artist; Hellmate는 일본 발매 추정. billboard.com /artist/nexz/ 404 -> 빌보드200 차트 페이지 2026-09-05~2026-11-21자 12주 확인, 앨범 없음(규칙 C); 오리콘 2026-09-14자 9위(SAUCIN’); UK Top100 확인: 2026-08-28, 2026-09-04, 2026-09-11자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.jype.com/Artist; Hellmate는 일본 발매 추정. billboard.com /artist/nexz/ 404; 2026-09-05~2026-11-21자 11주 확인; 실패 2026-11-14(HTTP 200); 오리콘 2026-09-14자 9위(SAUCIN’); UK Top100 확인: 2026-08-28, 2026-09-04, 2026-09-11자",
   "live": null,
   "ins": [
    {
@@ -3992,9 +3981,9 @@ const D_REAL=[
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 43.3만, 초동 집계 48팀 중 27위(상위 56%) · 비슷한 규모: KickFlip, ROSÉ",
-    "sug": "초동 43.3만(27위) 규모의 동급 팀(KickFlip, ROSÉ)과 해외 성적을 비교해 강점 시장 선택",
-    "txt": "초동 27위/48팀 → 동급 KickFlip·ROSÉ와 비교"
+    "obs": "초동 43.3만, 초동 집계 49팀 중 28위(상위 57%) · 비슷한 규모: KickFlip, ROSÉ",
+    "sug": "초동 43.3만(28위) 규모의 동급 팀(KickFlip, ROSÉ)과 해외 성적을 비교해 강점 시장 선택",
+    "txt": "초동 28위/49팀 → 동급 KickFlip·ROSÉ와 비교"
    }
   ]
  },
@@ -4020,7 +4009,7 @@ const D_REAL=[
    61
   ],
   "c": [
-   null,
+   "확인 불가",
    17,
    null,
    null,
@@ -4046,15 +4035,15 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": ""
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.jype.com/Artist; 국내 첫 미니앨범. 직전 국내 음반 미확인(Portfolio·GOOD GIRL BUT NOT FOR YOU·New Emotion은 일본 발매로 보임). 전작 미등록. /artist/niziu/ 페이지에 차트 이력 블록 없음 -> 빌보드200 차트 페이지 2026-10-10~2026-11-21자 7주 확인, 앨범 없음(규칙 C); 오리콘 2026-10-19자 17위(Sour Grapes); UK Top100 확인: 2026-10-02, 2026-10-09, 2026-10-16자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.jype.com/Artist; 국내 첫 미니앨범. 직전 국내 음반 미확인(Portfolio·GOOD GIRL BUT NOT FOR YOU·New Emotion은 일본 발매로 보임). 전작 미등록. /artist/niziu/ 페이지에 차트 이력 블록 없음; 2026-10-10~2026-11-21자 6주 확인; 실패 2026-11-14(HTTP 200); 오리콘 2026-10-19자 17위(Sour Grapes); UK Top100 확인: 2026-10-02, 2026-10-09, 2026-10-16자",
   "live": null,
   "ins": [
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 22.7만, 초동 집계 48팀 중 34위(상위 71%) · 비슷한 규모: TWICE, WayV",
+    "obs": "초동 22.7만, 초동 집계 49팀 중 35위(상위 71%) · 비슷한 규모: TWICE, WayV",
     "sug": "초동 22.7만로 하위권 → 국내 팬덤 확대가 우선(팬사인회·팝업·자체 콘텐츠) · 동급 TWICE, WayV 사례 참고",
-    "txt": "초동 34위/48팀 → 동급 TWICE·WayV와 비교"
+    "txt": "초동 35위/49팀 → 동급 TWICE·WayV와 비교"
    }
   ]
  },
@@ -4080,7 +4069,7 @@ const D_REAL=[
    null
   ],
   "c": [
-   null,
+   "확인 불가",
    "50위 밖",
    null,
    null,
@@ -4106,7 +4095,7 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20261022022000/https://kworb.net/charts/aitunes/mx.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.jype.com/Artist. billboard.com /artist/xdinary-heroes/ 404 -> 빌보드200 차트 페이지 2026-10-24~2026-11-21자 5주 확인, 앨범 없음(규칙 C); 오리콘 무료 공개 Top50 확인: 2026-10-26, 2026-11-02, 2026-11-09자; UK Top100 확인: 2026-10-16, 2026-10-23, 2026-10-30자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.jype.com/Artist. billboard.com /artist/xdinary-heroes/ 404; 2026-10-24~2026-11-21자 4주 확인; 실패 2026-11-14(HTTP 200); 오리콘 무료 공개 Top50 확인: 2026-10-26, 2026-11-02, 2026-11-09자; UK Top100 확인: 2026-10-16, 2026-10-23, 2026-10-30자",
   "live": null,
   "ins": [
    {
@@ -4119,9 +4108,9 @@ const D_REAL=[
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 11.1만, 초동 집계 48팀 중 39위(상위 81%) · 비슷한 규모: SHINee, XLOV",
+    "obs": "초동 11.1만, 초동 집계 49팀 중 40위(상위 82%) · 비슷한 규모: SHINee, XLOV",
     "sug": "초동 11.1만로 하위권 → 국내 팬덤 확대가 우선(팬사인회·팝업·자체 콘텐츠) · 동급 SHINee, XLOV 사례 참고",
-    "txt": "초동 39위/48팀 → 동급 SHINee·XLOV와 비교"
+    "txt": "초동 40위/49팀 → 동급 SHINee·XLOV와 비교"
    }
   ]
  },
@@ -4147,7 +4136,7 @@ const D_REAL=[
    null
   ],
   "c": [
-   null,
+   "확인 불가",
    "50위 밖",
    null,
    null,
@@ -4173,22 +4162,22 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20261011203403/https://kworb.net/charts/aitunes/ar.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.jype.com/Artist. billboard.com /artist/kickflip/ 404 -> 빌보드200 차트 페이지 2026-10-17~2026-11-21자 6주 확인, 앨범 없음(규칙 C); 오리콘 무료 공개 Top50 확인: 2026-10-19, 2026-10-26, 2026-11-02자; UK Top100 확인: 2026-10-09, 2026-10-16, 2026-10-23자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.jype.com/Artist. billboard.com /artist/kickflip/ 404; 2026-10-17~2026-11-21자 5주 확인; 실패 2026-11-14(HTTP 200); 오리콘 무료 공개 Top50 확인: 2026-10-19, 2026-10-26, 2026-11-02자; UK Top100 확인: 2026-10-09, 2026-10-16, 2026-10-23자",
   "live": null,
   "ins": [
    {
     "rule": "팬덤>대중성",
     "p": 5,
-    "obs": "초동 53.2만(초동 집계 48팀 중 24위)이지만 Hot 100·Global 200 미진입",
+    "obs": "초동 53.2만(초동 집계 49팀 중 25위)이지만 Hot 100·Global 200 미진입",
     "sug": "초동 53.2만 팬덤에 비해 음원 대중성 약함 → 예능·숏폼·OST로 대중 노출 확대",
     "txt": "초동 53.2만·곡 차트 미진입 → 예능·숏폼 노출"
    },
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 53.2만, 초동 집계 48팀 중 24위(상위 50%) · 비슷한 규모: i-dle, RESCENE",
-    "sug": "초동 53.2만(24위) 규모의 동급 팀(i-dle, RESCENE)과 해외 성적을 비교해 강점 시장 선택",
-    "txt": "초동 24위/48팀 → 동급 i-dle·RESCENE와 비교"
+    "obs": "초동 53.2만, 초동 집계 49팀 중 25위(상위 51%) · 비슷한 규모: i-dle, RESCENE",
+    "sug": "초동 53.2만(25위) 규모의 동급 팀(i-dle, RESCENE)과 해외 성적을 비교해 강점 시장 선택",
+    "txt": "초동 25위/49팀 → 동급 i-dle·RESCENE와 비교"
    }
   ]
  },
@@ -4214,7 +4203,7 @@ const D_REAL=[
    17
   ],
   "c": [
-   null,
+   "확인 불가",
    "50위 밖",
    null,
    null,
@@ -4240,7 +4229,7 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20260810230731/https://kworb.net/charts/aitunes/mx.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.starship-ent.com/artist; idx는 GUIDE BOOK VER.. billboard.com /artist/kiiikiii/ 404 -> 빌보드200 차트 페이지 2026-08-22~2026-11-21자 14주 확인, 앨범 없음(규칙 C); 오리콘 무료 공개 Top50 확인: 2026-08-24, 2026-08-31, 2026-09-07자; UK Top100 확인: 2026-08-14, 2026-08-21, 2026-08-28자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.starship-ent.com/artist; idx는 GUIDE BOOK VER.. billboard.com /artist/kiiikiii/ 404; 2026-08-22~2026-11-21자 13주 확인; 실패 2026-11-14(HTTP 200); 오리콘 무료 공개 Top50 확인: 2026-08-24, 2026-08-31, 2026-09-07자; UK Top100 확인: 2026-08-14, 2026-08-21, 2026-08-28자",
   "live": null,
   "ins": [
    {
@@ -4348,7 +4337,7 @@ const D_REAL=[
    null
   ],
   "c": [
-   null,
+   "확인 불가",
    "50위 밖",
    null,
    null,
@@ -4374,15 +4363,15 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20250916210350/https://kworb.net/charts/aitunes/ar.html ; https://web.archive.org/web/20250924171906/https://kworb.net/charts/aitunes/co.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv manual 2026-11-05). 감지: 한터 I did it: 미니앨범 1집(데뷔작, 2025-09-15) → 이전 미니/정규 없음 = 전작 없음. 이후 PUSH BACK(2025-11-20)·FLY!(2026-05-27)은 싱글앨범(규칙 B). 전작 미등록. billboard.com /artist/idid/ 404 -> 빌보드200 차트 페이지 2025-09-27~2026-11-21자 61주 확인, 앨범 없음(규칙 C); 오리콘 무료 공개 Top50 확인: 2025-09-29, 2025-10-06, 2025-10-13자; UK Top100 확인: 2025-09-19, 2025-09-26, 2025-10-03자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv manual 2026-11-05). 감지: 한터 I did it: 미니앨범 1집(데뷔작, 2025-09-15) → 이전 미니/정규 없음 = 전작 없음. 이후 PUSH BACK(2025-11-20)·FLY!(2026-05-27)은 싱글앨범(규칙 B). 전작 미등록. billboard.com /artist/idid/ 404; 2025-09-27~2026-11-21자 60주 확인; 실패 2026-11-14(HTTP 200); 오리콘 무료 공개 Top50 확인: 2025-09-29, 2025-10-06, 2025-10-13자; UK Top100 확인: 2025-09-19, 2025-09-26, 2025-10-03자",
   "live": null,
   "ins": [
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 39.5만, 초동 집계 48팀 중 28위(상위 58%) · 비슷한 규모: ROSÉ, ILLIT",
-    "sug": "초동 39.5만(28위) 규모의 동급 팀(ROSÉ, ILLIT)과 해외 성적을 비교해 강점 시장 선택",
-    "txt": "초동 28위/48팀 → 동급 ROSÉ·ILLIT와 비교"
+    "obs": "초동 39.5만, 초동 집계 49팀 중 29위(상위 59%) · 비슷한 규모: ROSÉ, ILLIT",
+    "sug": "초동 39.5만(29위) 규모의 동급 팀(ROSÉ, ILLIT)과 해외 성적을 비교해 강점 시장 선택",
+    "txt": "초동 29위/49팀 → 동급 ROSÉ·ILLIT와 비교"
    }
   ]
  },
@@ -4408,7 +4397,7 @@ const D_REAL=[
    null
   ],
   "c": [
-   null,
+   "확인 불가",
    "50위 밖",
    null,
    null,
@@ -4434,15 +4423,15 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20260810230731/https://kworb.net/charts/aitunes/mx.html ; https://web.archive.org/web/20260807110008/https://kworb.net/charts/aitunes/br.html ; https://web.archive.org/web/20260808193835/https://kworb.net/charts/aitunes/br.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.starship-ent.com/artist; 데뷔 미니 1집. idx는 Always Ver.. 전작 미등록. billboard.com /artist/aen/ 404 -> 빌보드200 차트 페이지 2026-08-15~2026-11-21자 15주 확인, 앨범 없음(규칙 C); 오리콘 무료 공개 Top50 확인: 2026-08-17, 2026-08-24, 2026-08-31자; UK Top100 확인: 2026-08-07, 2026-08-14, 2026-08-21자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.starship-ent.com/artist; 데뷔 미니 1집. idx는 Always Ver.. 전작 미등록. billboard.com /artist/aen/ 404; 2026-08-15~2026-11-21자 14주 확인; 실패 2026-11-14(HTTP 200); 오리콘 무료 공개 Top50 확인: 2026-08-17, 2026-08-24, 2026-08-31자; UK Top100 확인: 2026-08-07, 2026-08-14, 2026-08-21자",
   "live": null,
   "ins": [
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 1.1만, 초동 집계 48팀 중 48위(상위 100%)",
+    "obs": "초동 1.1만, 초동 집계 49팀 중 49위(상위 100%)",
     "sug": "초동 1.1만로 하위권 → 국내 팬덤 확대가 우선(팬사인회·팝업·자체 콘텐츠)",
-    "txt": "초동 48위/48팀 → 국내 팬덤 확대"
+    "txt": "초동 49위/49팀 → 국내 팬덤 확대"
    }
   ]
  },
@@ -4468,7 +4457,7 @@ const D_REAL=[
    null
   ],
   "c": [
-   null,
+   "확인 불가",
    1,
    null,
    null,
@@ -4494,7 +4483,7 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20260605123140/https://kworb.net/charts/aitunes/mx.html ; https://web.archive.org/web/20260605212337/https://kworb.net/charts/aitunes/br.html ; https://web.archive.org/web/20260603054548/https://kworb.net/charts/aitunes/pe.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.ygfamily.com/en/main. /artist/treasure/ 페이지에 차트 이력 블록 없음 -> 빌보드200 차트 페이지 2026-06-13~2026-11-21자 24주 확인, 앨범 없음(규칙 C); 오리콘 2026-06-15자 1위(NEW WAV); UK Top100 확인: 2026-06-05, 2026-06-12, 2026-06-19자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://www.ygfamily.com/en/main. /artist/treasure/ 페이지에 차트 이력 블록 없음; 2026-06-13~2026-11-21자 23주 확인; 실패 2026-11-14(HTTP 200); 오리콘 2026-06-15자 1위(NEW WAV); UK Top100 확인: 2026-06-05, 2026-06-12, 2026-06-19자",
   "live": null,
   "ins": [
    {
@@ -4535,7 +4524,7 @@ const D_REAL=[
    33
   ],
   "c": [
-   null,
+   "확인 불가",
    "50위 밖",
    null,
    null,
@@ -4561,7 +4550,7 @@ const D_REAL=[
    "Hot 100": "https://www.billboard.com/charts/hot-100/2026-11-21/",
    "남미 iTunes": "https://web.archive.org/web/20260910164314/https://kworb.net/charts/aitunes/mx.html ; https://web.archive.org/web/20260917204020/https://kworb.net/charts/aitunes/mx.html ; https://web.archive.org/web/20260908004211/https://kworb.net/charts/aitunes/br.html ; https://web.archive.org/web/20260908172920/https://kworb.net/charts/aitunes/ar.html"
   },
-  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://cubeent.co.kr/; P1: 멜론 주간 3위 퇴사할게여 (Narr. 기안84). i-dle 멤버 솔로 정규 1집. idx는 집 ver.. billboard.com /artist/soyeon/ 404 -> 빌보드200 차트 페이지 2026-09-19~2026-11-21자 10주 확인, 앨범 없음(규칙 C); 오리콘 무료 공개 Top50 확인: 2026-09-21, 2026-09-28, 2026-10-05자; UK Top100 확인: 2026-09-11, 2026-09-18, 2026-09-25자",
+  "note": "자동 생성(auto_build.py, 레지스트리 data/teams/albums.csv roster 2026-11-05). 감지: 소속 확인: https://cubeent.co.kr/; P1: 멜론 주간 3위 퇴사할게여 (Narr. 기안84). i-dle 멤버 솔로 정규 1집. idx는 집 ver.. billboard.com /artist/soyeon/ 404; 2026-09-19~2026-11-21자 9주 확인; 실패 2026-11-14(HTTP 200); 오리콘 무료 공개 Top50 확인: 2026-09-21, 2026-09-28, 2026-10-05자; UK Top100 확인: 2026-09-11, 2026-09-18, 2026-09-25자",
   "live": null,
   "ins": [
    {
@@ -4708,9 +4697,9 @@ const D_REAL=[
    {
     "rule": "규모 위치",
     "p": 8,
-    "obs": "초동 21.6만, 초동 집계 48팀 중 35위(상위 73%) · 비슷한 규모: TWICE, WayV",
+    "obs": "초동 21.6만, 초동 집계 49팀 중 36위(상위 73%) · 비슷한 규모: TWICE, WayV",
     "sug": "초동 21.6만로 하위권 → 국내 팬덤 확대가 우선(팬사인회·팝업·자체 콘텐츠) · 동급 TWICE, WayV 사례 참고",
-    "txt": "초동 35위/48팀 → 동급 TWICE·WayV와 비교"
+    "txt": "초동 36위/49팀 → 동급 TWICE·WayV와 비교"
    }
   ]
  }

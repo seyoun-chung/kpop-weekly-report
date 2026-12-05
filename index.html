@@ -91,6 +91,7 @@ button.go:hover{background:var(--ink);color:var(--bg)}
 .newl span+span::before{content:"· ";color:var(--muted)}
 details.more summary{cursor:pointer;font-size:12px;color:var(--acc-ink);margin-top:6px}
 details.more p{font-size:12px;color:var(--muted);margin:4px 0 0}
+details.more p b{color:var(--ink);font-weight:700}
 
 /* 차트 묶음 */
 .sec{display:flex;flex-direction:column;gap:14px}
@@ -705,7 +706,7 @@ function draw(){
    const NTL=Object.values(NT).sort((a,b)=>b.c.size-a.c.size);
    $('trend').innerHTML=`<div class="tiles">
    <div class="tile"><div class="lb">${lb} 차트 K-POP 진입</div><div class="v num">${K.length}<small>/ ${R.length}자리</small></div><div class="s">${L.length}개 차트 Top 10 기준</div></div>
-   ${(TI=>`<div class="tile"><div class="lb">가장 많은 차트에 오른 팀</div>${TI.length>2?`<div class="v num">${TI.length}<small>팀 공동</small></div><div class="s">${L.length}개 차트 중 각 ${top.c.size}개</div><details class="more"><summary>전체 ${TI.length}팀 보기</summary><p>${esc(TI.map(t=>(t.en||t.n)+' ('+[...t.c].join(', ')+')').join(' · '))}</p></details></div>`:`<div class="v">${top?TI.map(t=>esc(t.en||t.n)).join(' · '):'없음'}${top&&TI.length===1&&top.a?`<small>${esc(top.a)}</small>`:''}</div><div class="s" title="${esc(TI.map(t=>(t.en||t.n)+': '+[...t.c].join(', ')).join(' / '))}">${top?`${L.length}개 차트 중 ${TI.length>1?'각 ':''}${top.c.size}개`:''}</div></div>`}`)(top?Object.values(cnt).filter(x=>x.c.size===top.c.size):[])}
+   ${(TI=>`<div class="tile"><div class="lb">가장 많은 차트에 오른 팀</div>${TI.length>2?`<div class="v num">${TI.length}<small>팀 공동</small></div><div class="s">${L.length}개 차트 중 각 ${top.c.size}개</div><details class="more"><summary>전체 ${TI.length}팀 보기</summary><p>${TI.map(t=>`<b>${esc(t.en||t.n)}</b> (${esc([...t.c].join(', '))})`).join(' · ')}</p></details></div>`:`<div class="v">${top?TI.map(t=>esc(t.en||t.n)).join(' · '):'없음'}${top&&TI.length===1&&top.a?`<small>${esc(top.a)}</small>`:''}</div><div class="s" title="${esc(TI.map(t=>(t.en||t.n)+': '+[...t.c].join(', ')).join(' / '))}">${top?`${L.length}개 차트 중 ${TI.length>1?'각 ':''}${top.c.size}개`:''}</div></div>`}`)(top?Object.values(cnt).filter(x=>x.c.size===top.c.size):[])}
    <div class="tile"><div class="lb">K-POP 신규 진입 <span class="new">NEW</span></div><div class="v num">${NEW.length}<small>건</small></div>${NEW.length?`<details class="more"><summary>전체 ${NEW.length}건 보기</summary><p>${esc(NEW.join(', '))}</p></details>`:''}</div></div>`;return}
   const k=L.reduce((s,c)=>s+c.l.filter(isK).length,0);
   const NEW=L.flatMap(c=>c.l.map((n,i)=>DL[(i+c.t.length)%10]==='N'&&isK(n)?`${n} (${c.t})`:null)).filter(Boolean);

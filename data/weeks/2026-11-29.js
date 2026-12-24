@@ -13,7 +13,7 @@ const CH_REAL=[
    {
     "n": "엔하이픈",
     "en": "ENHYPEN",
-    "key": "엔하이픈",
+    "key": "enhypen",
     "s": "THE SIN : PARALLEL WORLD",
     "a": "",
     "g": "",
@@ -36,8 +36,8 @@ const CH_REAL=[
    },
    {
     "n": "웬디",
-    "en": "웬디",
-    "key": "웬디",
+    "en": "WENDY",
+    "key": "wendy",
     "s": "Gleam Hour",
     "a": "",
     "g": "",
@@ -61,7 +61,7 @@ const CH_REAL=[
    {
     "n": "엔시티 드림",
     "en": "NCT DREAM",
-    "key": "엔시티드림",
+    "key": "nctdream",
     "s": "DREAM AFTER DREAM",
     "a": "",
     "g": "",
@@ -73,7 +73,7 @@ const CH_REAL=[
    {
     "n": "나연",
     "en": "NAYEON",
-    "key": "나연",
+    "key": "nayeon",
     "s": "NA-sty, TAPE",
     "a": "",
     "g": "",
@@ -85,7 +85,7 @@ const CH_REAL=[
    {
     "n": "투모로우바이투게더",
     "en": "TOMORROW X TOGETHER",
-    "key": "투모로우바이투게더",
+    "key": "tomorrowxtogether",
     "s": "PERFECT STORM",
     "a": "",
     "g": "",
@@ -121,7 +121,7 @@ const CH_REAL=[
    {
     "n": "방탄소년단",
     "en": "BTS",
-    "key": "방탄소년단",
+    "key": "bts",
     "s": "LOVE YOURSELF 승 HER",
     "a": "빅히트",
     "g": "하이브",
@@ -192,7 +192,7 @@ const CH_REAL=[
    {
     "n": "투모로우바이투게더",
     "en": "TOMORROW X TOGETHER",
-    "key": "투모로우바이투게더",
+    "key": "tomorrowxtogether",
     "s": "PERFECT STORM",
     "a": "",
     "g": "",
@@ -216,7 +216,7 @@ const CH_REAL=[
    {
     "n": "웬디 (WENDY)",
     "en": "WENDY",
-    "key": "웬디",
+    "key": "wendy",
     "s": "Gleam Hour",
     "a": "",
     "g": "",
@@ -286,8 +286,8 @@ const CH_REAL=[
    },
    {
     "n": "A2O, A2O LITE",
-    "en": "A2O, A2O LITE",
-    "key": "a2o",
+    "en": "A2O LITE",
+    "key": "a2olite",
     "s": "NEON",
     "a": "A2O",
     "g": "A2O",
@@ -561,7 +561,7 @@ const CH_REAL=[
    {
     "n": "Wham!",
     "en": "Wham!",
-    "key": "wham!",
+    "key": "wham",
     "s": "Last Christmas",
     "a": "",
     "g": "",
@@ -621,7 +621,7 @@ const CH_REAL=[
    {
     "n": "Tame Impala & JENNIE",
     "en": "Tame Impala & JENNIE",
-    "key": "jennie",
+    "key": "tameimpalajennie",
     "s": "Dracula",
     "a": "OA",
     "g": "OA",
@@ -668,7 +668,7 @@ const CH_REAL=[
    {
     "n": "Stray Kids",
     "en": "Stray Kids",
-    "key": "stray kids",
+    "key": "straykids",
     "s": "SUIATSU",
     "a": "JYP",
     "g": "JYP",
@@ -740,7 +740,7 @@ const CH_REAL=[
    {
     "n": "&TEAM",
     "en": "&TEAM",
-    "key": "&team",
+    "key": "team",
     "s": "Mark on Me",
     "a": "",
     "g": "",
@@ -930,7 +930,7 @@ const CH_REAL=[
    {
     "n": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
     "en": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-    "key": "justice,tameimpala,sza,grandtheftautovi,kinggizzard&thelizardwizard",
+    "key": "justicetameimpalaszagrandtheftautovikinggizzardthelizardwizard",
     "s": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
     "a": "",
     "g": "",
@@ -954,7 +954,7 @@ const CH_REAL=[
    {
     "n": "KAROL G, Judeline, rusowsky",
     "en": "KAROL G, Judeline, rusowsky",
-    "key": "karolg,judeline,rusowsky",
+    "key": "karolgjudelinerusowsky",
     "s": "BbY WOW",
     "a": "",
     "g": "",
@@ -978,7 +978,7 @@ const CH_REAL=[
    {
     "n": "Wham!",
     "en": "Wham!",
-    "key": "wham!",
+    "key": "wham",
     "s": "Last Christmas",
     "a": "",
     "g": "",
@@ -1014,7 +1014,7 @@ const CH_REAL=[
    {
     "n": "Fuerza Regida, Grand Theft Auto VI",
     "en": "Fuerza Regida, Grand Theft Auto VI",
-    "key": "fuerzaregida,grandtheftautovi",
+    "key": "fuerzaregidagrandtheftautovi",
     "s": "Suzuki (from GTAVI: The Album)",
     "a": "",
     "g": "",
@@ -1026,7 +1026,7 @@ const CH_REAL=[
    {
     "n": "ADÉLA",
     "en": "ADÉLA",
-    "key": "adéla",
+    "key": "adla",
     "s": "Nicole Kidman",
     "a": "",
     "g": "",
@@ -1097,7 +1097,7 @@ const CH_REAL=[
    {
     "n": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
     "en": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-    "key": "justice,sza,kinggizzard&thelizardwizard&tameimpala",
+    "key": "justiceszakinggizzardthelizardwizardtameimpala",
     "s": "Flower In A Hurricane",
     "a": "",
     "g": "",
@@ -1121,7 +1121,7 @@ const CH_REAL=[
    {
     "n": "KAROL G, Judeline & rusowsky",
     "en": "KAROL G, Judeline & rusowsky",
-    "key": "karolg,judeline&rusowsky",
+    "key": "karolgjudelinerusowsky",
     "s": "BbY WOW",
     "a": "",
     "g": "",
@@ -1145,7 +1145,7 @@ const CH_REAL=[
    {
     "n": "Wham!",
     "en": "Wham!",
-    "key": "wham!",
+    "key": "wham",
     "s": "Last Christmas (Single Version)",
     "a": "",
     "g": "",
@@ -1192,7 +1192,7 @@ const CH_REAL=[
    {
     "n": "Rito Riba, Siddhant kaushal",
     "en": "Rito Riba, Siddhant kaushal",
-    "key": "ritoriba,siddhantkaushal",
+    "key": "ritoribasiddhantkaushal",
     "s": "Dilruba Dilnasheen",
     "a": "",
     "g": "",
@@ -1216,7 +1216,7 @@ const CH_REAL=[
    {
     "n": "Shakira, Burna Boy",
     "en": "Shakira, Burna Boy",
-    "key": "shakira,burnaboy",
+    "key": "shakiraburnaboy",
     "s": "Dai Dai",
     "a": "",
     "g": "",
@@ -1228,7 +1228,7 @@ const CH_REAL=[
    {
     "n": "Hamza Malik, Zain Zohaib",
     "en": "Hamza Malik, Zain Zohaib",
-    "key": "hamzamalik,zainzohaib",
+    "key": "hamzamalikzainzohaib",
     "s": "Alfaaz",
     "a": "",
     "g": "",
@@ -1240,7 +1240,7 @@ const CH_REAL=[
    {
     "n": "Tippu, Sai Abhyankkar",
     "en": "Tippu, Sai Abhyankkar",
-    "key": "tippu,saiabhyankkar",
+    "key": "tippusaiabhyankkar",
     "s": "Veezha Veera",
     "a": "",
     "g": "",
@@ -1252,7 +1252,7 @@ const CH_REAL=[
    {
     "n": "ARJN, KDS, FIFTY4, Shreya Ghoshal",
     "en": "ARJN, KDS, FIFTY4, Shreya Ghoshal",
-    "key": "arjn,kds,fifty4,shreyaghoshal",
+    "key": "arjnkdsfifty4shreyaghoshal",
     "s": "KALYANI (Remix)",
     "a": "",
     "g": "",
@@ -1264,7 +1264,7 @@ const CH_REAL=[
    {
     "n": "KAROL G, Judeline, rusowsky",
     "en": "KAROL G, Judeline, rusowsky",
-    "key": "karolg,judeline,rusowsky",
+    "key": "karolgjudelinerusowsky",
     "s": "BbY WOW",
     "a": "",
     "g": "",
@@ -1276,7 +1276,7 @@ const CH_REAL=[
    {
     "n": "Fede Vigevani, Club Misterio",
     "en": "Fede Vigevani, Club Misterio",
-    "key": "fedevigevani,clubmisterio",
+    "key": "fedevigevaniclubmisterio",
     "s": "BACKROOMS",
     "a": "",
     "g": "",
@@ -1288,7 +1288,7 @@ const CH_REAL=[
    {
     "n": "Justice, Grand Theft Auto VI",
     "en": "Justice, Grand Theft Auto VI",
-    "key": "justice,grandtheftautovi",
+    "key": "justicegrandtheftautovi",
     "s": "Flower In A Hurricane (feat. Tame Impala, SZA & King Gizzard & The Lizard Wizard)",
     "a": "",
     "g": "",
@@ -1300,7 +1300,7 @@ const CH_REAL=[
    {
     "n": "Banjaare, Roni",
     "en": "Banjaare, Roni",
-    "key": "banjaare,roni",
+    "key": "banjaareroni",
     "s": "Barsaat",
     "a": "",
     "g": "",

@@ -13,7 +13,7 @@ const CH_REAL=[
    {
     "n": "마크리",
     "en": "Mark Lee(마크리)",
-    "key": "mark lee",
+    "key": "marklee마크리",
     "s": "WINDMILL, PHOTO ART BOOK",
     "a": "Upper Room",
     "g": "Upper Room",
@@ -25,7 +25,7 @@ const CH_REAL=[
    {
     "n": "엑소-카이세훈(EXO-KASE)",
     "en": "EXO-KASE",
-    "key": "exo-kase",
+    "key": "exokase",
     "s": "Waking Up The City",
     "a": "SM",
     "g": "SM",
@@ -37,7 +37,7 @@ const CH_REAL=[
    {
     "n": "태연",
     "en": "태연(TAEYEON)",
-    "key": "taeyeon",
+    "key": "태연taeyeon",
     "s": "Unspecial",
     "a": "SM",
     "g": "SM",
@@ -73,7 +73,7 @@ const CH_REAL=[
    {
     "n": "엔시티 드림",
     "en": "NCT DREAM",
-    "key": "엔시티드림",
+    "key": "nctdream",
     "s": "DREAM AFTER DREAM",
     "a": "",
     "g": "",
@@ -97,7 +97,7 @@ const CH_REAL=[
    {
     "n": "엔하이픈",
     "en": "ENHYPEN",
-    "key": "엔하이픈",
+    "key": "enhypen",
     "s": "THE SIN : PARALLEL WORLD",
     "a": "",
     "g": "",
@@ -144,7 +144,7 @@ const CH_REAL=[
    {
     "n": "Mark Lee",
     "en": "Mark Lee(마크리)",
-    "key": "mark lee",
+    "key": "marklee마크리",
     "s": "WINDMILL",
     "a": "Upper Room",
     "g": "Upper Room",
@@ -156,7 +156,7 @@ const CH_REAL=[
    {
     "n": "EXO-KASE",
     "en": "EXO-KASE",
-    "key": "exo-kase",
+    "key": "exokase",
     "s": "Waking Up The City - The 1st Mini Album",
     "a": "SM",
     "g": "SM",
@@ -168,7 +168,7 @@ const CH_REAL=[
    {
     "n": "EXO-KASE",
     "en": "EXO-KASE",
-    "key": "exo-kase",
+    "key": "exokase",
     "s": "Waking Up The City - The 1st Mini Album (SMC)",
     "a": "SM",
     "g": "SM",
@@ -180,7 +180,7 @@ const CH_REAL=[
    {
     "n": "태연 (TAEYEON)",
     "en": "태연(TAEYEON)",
-    "key": "taeyeon",
+    "key": "태연taeyeon",
     "s": "Unspecial - The 4th Album",
     "a": "SM",
     "g": "SM",
@@ -203,8 +203,8 @@ const CH_REAL=[
    },
    {
     "n": "A2O, A2O SOUL",
-    "en": "A2O, A2O SOUL",
-    "key": "a2o",
+    "en": "A2O SOUL",
+    "key": "a2osoul",
     "s": "SUPERSTAR",
     "a": "A2O",
     "g": "A2O",
@@ -240,7 +240,7 @@ const CH_REAL=[
    {
     "n": "태연 (TAEYEON)",
     "en": "태연(TAEYEON)",
-    "key": "taeyeon",
+    "key": "태연taeyeon",
     "s": "Unspecial - The 4th Album (SMC)",
     "a": "SM",
     "g": "SM",
@@ -252,7 +252,7 @@ const CH_REAL=[
    {
     "n": "Mark Lee",
     "en": "Mark Lee(마크리)",
-    "key": "mark lee",
+    "key": "marklee마크리",
     "s": "WINDMILL (WITHVUU)",
     "a": "Upper Room",
     "g": "Upper Room",
@@ -310,8 +310,8 @@ const CH_REAL=[
    },
    {
     "n": "A2O, A2O LITE",
-    "en": "A2O, A2O LITE",
-    "key": "a2o",
+    "en": "A2O LITE",
+    "key": "a2olite",
     "s": "NEON",
     "a": "A2O",
     "g": "A2O",
@@ -383,7 +383,7 @@ const CH_REAL=[
    {
     "n": "아이오아이 (I.O.I)",
     "en": "I.O.I",
-    "key": "아이오아이",
+    "key": "ioi",
     "s": "갑자기",
     "a": "",
     "g": "",
@@ -561,7 +561,7 @@ const CH_REAL=[
    {
     "n": "Wham!",
     "en": "Wham!",
-    "key": "wham!",
+    "key": "wham",
     "s": "Last Christmas",
     "a": "",
     "g": "",
@@ -668,7 +668,7 @@ const CH_REAL=[
    {
     "n": "ONE N’ ONLY",
     "en": "ONE N’ ONLY",
-    "key": "onen’only",
+    "key": "onenonly",
     "s": "MEGA GOLDEN",
     "a": "",
     "g": "",
@@ -704,7 +704,7 @@ const CH_REAL=[
    {
     "n": "Stray Kids",
     "en": "Stray Kids",
-    "key": "stray kids",
+    "key": "straykids",
     "s": "SUIATSU",
     "a": "JYP",
     "g": "JYP",
@@ -716,7 +716,7 @@ const CH_REAL=[
    {
     "n": "&TEAM",
     "en": "&TEAM",
-    "key": "&team",
+    "key": "team",
     "s": "Mark on Me",
     "a": "",
     "g": "",
@@ -728,7 +728,7 @@ const CH_REAL=[
    {
     "n": "フレン・E・ルスタリオ",
     "en": "フレン・E・ルスタリオ",
-    "key": "フレン・e・ルスタリオ",
+    "key": "e",
     "s": "FACETS",
     "a": "",
     "g": "",
@@ -942,7 +942,7 @@ const CH_REAL=[
    {
     "n": "Wham!",
     "en": "Wham!",
-    "key": "wham!",
+    "key": "wham",
     "s": "Last Christmas",
     "a": "",
     "g": "",
@@ -954,7 +954,7 @@ const CH_REAL=[
    {
     "n": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
     "en": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-    "key": "justice,tameimpala,sza,grandtheftautovi,kinggizzard&thelizardwizard",
+    "key": "justicetameimpalaszagrandtheftautovikinggizzardthelizardwizard",
     "s": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
     "a": "",
     "g": "",
@@ -978,7 +978,7 @@ const CH_REAL=[
    {
     "n": "KAROL G, Judeline, rusowsky",
     "en": "KAROL G, Judeline, rusowsky",
-    "key": "karolg,judeline,rusowsky",
+    "key": "karolgjudelinerusowsky",
     "s": "BbY WOW",
     "a": "",
     "g": "",
@@ -1133,7 +1133,7 @@ const CH_REAL=[
    {
     "n": "Wham!",
     "en": "Wham!",
-    "key": "wham!",
+    "key": "wham",
     "s": "Last Christmas (Single Version)",
     "a": "",
     "g": "",
@@ -1192,7 +1192,7 @@ const CH_REAL=[
    {
     "n": "Rito Riba, Siddhant Kaushal",
     "en": "Rito Riba, Siddhant Kaushal",
-    "key": "ritoriba,siddhantkaushal",
+    "key": "ritoribasiddhantkaushal",
     "s": "Dilruba Dilnasheen",
     "a": "",
     "g": "",
@@ -1204,7 +1204,7 @@ const CH_REAL=[
    {
     "n": "ARJN, KDS, FIFTY4, Shreya Ghoshal",
     "en": "ARJN, KDS, FIFTY4, Shreya Ghoshal",
-    "key": "arjn,kds,fifty4,shreyaghoshal",
+    "key": "arjnkdsfifty4shreyaghoshal",
     "s": "KALYANI (Remix)",
     "a": "",
     "g": "",
@@ -1216,7 +1216,7 @@ const CH_REAL=[
    {
     "n": "Shakira, Burna Boy",
     "en": "Shakira, Burna Boy",
-    "key": "shakira,burnaboy",
+    "key": "shakiraburnaboy",
     "s": "Dai Dai",
     "a": "",
     "g": "",
@@ -1252,7 +1252,7 @@ const CH_REAL=[
    {
     "n": "Hamza Malik, Zain Zohaib",
     "en": "Hamza Malik, Zain Zohaib",
-    "key": "hamzamalik,zainzohaib",
+    "key": "hamzamalikzainzohaib",
     "s": "Alfaaz",
     "a": "",
     "g": "",
@@ -1264,7 +1264,7 @@ const CH_REAL=[
    {
     "n": "Tippu, Sai Abhyankkar",
     "en": "Tippu, Sai Abhyankkar",
-    "key": "tippu,saiabhyankkar",
+    "key": "tippusaiabhyankkar",
     "s": "Veezha Veera",
     "a": "",
     "g": "",
@@ -1276,7 +1276,7 @@ const CH_REAL=[
    {
     "n": "Wham!",
     "en": "Wham!",
-    "key": "wham!",
+    "key": "wham",
     "s": "Last Christmas",
     "a": "",
     "g": "",
@@ -1288,7 +1288,7 @@ const CH_REAL=[
    {
     "n": "KAROL G, Judeline, rusowsky",
     "en": "KAROL G, Judeline, rusowsky",
-    "key": "karolg,judeline,rusowsky",
+    "key": "karolgjudelinerusowsky",
     "s": "BbY WOW",
     "a": "",
     "g": "",
@@ -1300,7 +1300,7 @@ const CH_REAL=[
    {
     "n": "Boney M.",
     "en": "Boney M.",
-    "key": "boneym.",
+    "key": "boneym",
     "s": "Daddy Cool (Live)",
     "a": "",
     "g": "",
